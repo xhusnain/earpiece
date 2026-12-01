@@ -1,0 +1,60 @@
+{
+  "seller": "Parcelwise",
+  "product": "returns software for online stores",
+  "vocabulary": ["Parcelwise", "ReturnHero", "Shopify", "Gorgias", "Zendesk", "COO", "store credit", "refund", "returns"],
+  "checklist": [
+    { "key": "pain", "label": "Pain", "hint": "What is broken today, in their words" },
+    { "key": "impact", "label": "Impact", "hint": "A number: tickets, days to refund, hours" },
+    { "key": "process", "label": "Current process", "hint": "Tools and people involved now" },
+    { "key": "decision", "label": "Decision maker", "hint": "Who signs, who else must agree" },
+    { "key": "competition", "label": "Competition", "hint": "Who else they are looking at" },
+    { "key": "timeline", "label": "Timeline", "hint": "When they want it fixed, and why then" },
+    { "key": "next", "label": "Next step", "hint": "A dated meeting with the right people" }
+  ],
+  "instant": [
+    {
+      "key": "returnhero",
+      "kind": "battlecard",
+      "title": "ReturnHero",
+      "patterns": ["return ?hero", "return ?hiro", "returnhero"],
+      "points": [
+        "We refund at the first carrier scan. They refund on warehouse arrival.",
+        "Instant exchanges are on our $490 plan. Theirs start at $650.",
+        "Ask what they like about it and what is still missing."
+      ]
+    },
+    {
+      "key": "price",
+      "kind": "objection",
+      "title": "Price",
+      "patterns": ["too expensive", "more than (that|we pay|what we pay)", "what does (it|this|that) cost", "how much (is|does|would)", "\\bpricing\\b", "\\bbudget\\b", "cheaper", "quoted us"],
+      "points": [
+        "Growth is $490 a month. Monthly, cancel any time.",
+        "30-day pilot at no cost, no setup fee.",
+        "No discount on a first call. Tie the price to their ticket number."
+      ]
+    },
+    {
+      "key": "authority",
+      "kind": "objection",
+      "title": "Needs sign-off",
+      "patterns": ["run (this|it|that) by", "check with (my|our)", "talk to (my|our) (boss|coo|ceo|cfo|team|manager)", "need to ask", "not my (decision|call)", "(my|our) (coo|cfo|ceo|boss) (will|would|has to|needs to)"],
+      "points": [
+        "Ask what that person needs to see to say yes.",
+        "Offer a one-page summary with their own numbers.",
+        "Ask for 20 minutes with them on a specific day."
+      ]
+    },
+    {
+      "key": "stall",
+      "kind": "objection",
+      "title": "Stall",
+      "patterns": ["send (me|us|over) (some|more|the)? ?(information|info|details|something|a deck)", "after the holidays", "next quarter", "not (a|the right) (priority|time)", "circle back", "we('re| are) (slammed|swamped|too busy|really busy)"],
+      "points": [
+        "Agree to send it, then ask what it must answer.",
+        "Book the next call now, with a date.",
+        "Setup takes about a day and the pilot is free."
+      ]
+    }
+  ]
+}

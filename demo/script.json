@@ -1,0 +1,18 @@
+{
+  "title": "First call: Parcelwise rep with Maya, Head of CX at an online store",
+  "voices": { "rep": "Daniel", "prospect": "Samantha" },
+  "rate": { "rep": 178, "prospect": 172 },
+  "lines": [
+    { "speaker": "rep", "gapAfterMs": 800, "text": "Hi Maya, thanks for making time. Before I show you anything, how are you handling returns today?" },
+    { "speaker": "prospect", "gapAfterMs": 3800, "text": "Honestly, it's a mess. Customers email us, and two people on my team copy the order details into a spreadsheet by hand. It takes about four days to issue a refund." },
+    { "speaker": "rep", "gapAfterMs": 800, "text": "Four days is a long time. What does that cost you, in support tickets or in repeat customers?" },
+    { "speaker": "prospect", "gapAfterMs": 3800, "text": "We get around six hundred where is my refund tickets a month. But I should tell you, we are already looking at Return Hero." },
+    { "speaker": "rep", "gapAfterMs": 900, "text": "Sure, a lot of people look at them. So let me walk you through what we do. Parcelwise gives you a branded returns page on your own domain. It makes prepaid labels automatically with more than forty carriers. It handles instant exchanges, store credit, and refund rules by product and by reason. It also plugs into Gorgias and Zendesk, so your agents see the return status inside the ticket, and there are dashboards for return reasons, carriers, and refund times, and all of that installs in about a day." },
+    { "speaker": "prospect", "gapAfterMs": 3800, "text": "Okay, that's a lot. What does it cost? Return Hero quoted us three hundred dollars a month, and I'm guessing you are more than that." },
+    { "speaker": "rep", "gapAfterMs": 800, "text": "We are four ninety a month on the Growth plan. The difference is that instant exchanges and the helpdesk integrations are included. If your tickets fell by half, what would that be worth to your team each month?" },
+    { "speaker": "prospect", "gapAfterMs": 3800, "text": "Probably a full person's time. But I would need to run this by our COO, and honestly we are slammed until after the holidays. Can you just send me some information?" },
+    { "speaker": "rep", "gapAfterMs": 800, "text": "Happy to. What would your COO need to see to say yes? I can put that in a one page summary, and we take twenty minutes with him next Tuesday." },
+    { "speaker": "prospect", "gapAfterMs": 3800, "text": "He will want to see the numbers on refund time. If you can show that, Tuesday works." },
+    { "speaker": "rep", "gapAfterMs": 1500, "text": "Great. I'll send the one pager today, and a Tuesday invite for the three of us." }
+  ]
+}
